@@ -338,6 +338,7 @@ tr.total td.cost{font-size:16px}
         <button role="tab" data-tab="hospedagem" aria-selected="false" style="--tc:var(--vr)"><i></i>Hospedagem</button>
         <button role="tab" data-tab="deslocamentos" aria-selected="false" style="--tc:var(--bz)"><i></i>Deslocamentos</button>
         <button role="tab" data-tab="restaurantes" aria-selected="false" style="--tc:var(--si)"><i></i>Restaurantes</button>
+        <button role="tab" data-tab="custos" aria-selected="false" style="--tc:var(--ro)"><i></i>Custos</button>
         <button role="tab" data-tab="reservas" aria-selected="false" style="--tc:var(--alert)"><i></i>Reservas<span class="badge" id="badge" hidden></span></button>
         <button role="tab" data-tab="sugestoes" aria-selected="false" style="--tc:var(--ve)"><i></i>Sugestões</button>
         <span class="tabind" aria-hidden="true"></span>
@@ -472,10 +473,10 @@ tr.total td.cost{font-size:16px}
 
   <div class="sumcard" aria-live="polite">
     <span class="eyebrow">Total estimado com deslocamentos · casal</span>
-    <div class="big" id="tTotal">€ 264 a € 456</div>
+    <div class="big" id="tTotal">€ 243,20 a € 255,20</div>
     <p id="tNote">Transportes entre cidades e aeroportos, com o Alilaguna no transfer de Veneza.</p>
   </div>
-  <p style="max-width:85ch">A grande diferença de preço (quase € 200) depende de um único fator: <b>antecedência</b>. Para conseguir os valores da faixa mínima, é preciso comprar as passagens nos sites da Trenitalia ou Italo Treno com <b>60 a 90 dias de antecedência</b>, garantindo as tarifas Super Economy ou Smart. Comprando na semana da viagem ou na hora, paga-se a tarifa cheia (a faixa máxima ou até um pouco mais).</p>
+  <p style="max-width:85ch">O total soma os quatro trechos de trem (<b>€ 149,20</b> para o casal), o Leonardo Express em Roma (€ 28), o ônibus de ida e volta a Siena (€ 36 a € 48) e o barco Alilaguna em Veneza (€ 30).</p>
   <div class="note c-ve"><span class="eyebrow">Um detalhe sobre Veneza</span><p>Se para ir do hotel ao aeroporto vocês optarem pelo táxi aquático privativo (para maior conforto com as malas) em vez do Alilaguna, o custo desse trecho sobe de € 30 para cerca de € 130 o casal, alterando o total da viagem.</p></div>
 
   <h3 class="sec">Onde comprar as passagens <small>os sites e aplicativos necessários para emitir todas as passagens da viagem</small></h3>
@@ -511,6 +512,23 @@ tr.total td.cost{font-size:16px}
   <div class="meals" id="meals"></div>
 </section>
 
+<!-- CUSTOS -->
+<section class="panel c-ro" id="custos" role="tabpanel" hidden>
+  <div class="panel-head"><h2>Orçamento da viagem</h2><p>5 hotéis · 14 noites · Cotação do euro: R$ 6,30. Os reais foram convertidos com essa cotação.</p></div>
+  <h3 class="sec">Hotéis</h3>
+  <div class="tablewrap"><table><thead><tr><th>Hotel</th><th class="cost" style="width:22%">Euros</th><th class="cost" style="width:22%">Reais</th></tr></thead><tbody><tr class="c-ro"><td><span class="lg"><i></i>Roma</span><span class="sm">FH55 Grand Hotel Palatino</span></td><td class="cost">€ 777,71</td><td class="cost">R$ 4.899,57</td></tr><tr class="c-fi"><td><span class="lg"><i></i>Florença</span><span class="sm">Globus Urban Hotel</span></td><td class="cost">€ 443,94</td><td class="cost">R$ 2.796,82</td></tr><tr class="c-bz"><td><span class="lg"><i></i>Bolzano</span><span class="sm">Eisenhut Boutique Hotel</span></td><td class="cost">€ 624,44</td><td class="cost">R$ 3.933,97</td></tr><tr class="c-vr"><td><span class="lg"><i></i>Verona</span><span class="sm">Hotel Mastino</span></td><td class="cost">€ 277,35</td><td class="cost">R$ 1.747,31</td></tr><tr class="c-ve"><td><span class="lg"><i></i>Veneza</span><span class="sm">Riva del Vin Boutique Hotel</span></td><td class="cost">€ 452,64</td><td class="cost">R$ 2.851,63</td></tr><tr class="total"><td>Total<span class="sm">5 hotéis · 14 noites</span></td><td class="cost">€ 2.576,08</td><td class="cost">R$ 16.229,30</td></tr></tbody></table></div>
+  <h3 class="sec">Passagens aéreas</h3>
+  <div class="tablewrap"><table><thead><tr><th>Item</th><th class="cost" style="width:22%">Euros</th><th class="cost" style="width:22%">Reais</th></tr></thead><tbody><tr class="c-mu"><td><span class="lg"><i></i>Voos</span><span class="sm">GRU → Roma · Veneza → GRU</span></td><td class="cost">—</td><td class="cost">R$ 10.500,00</td></tr><tr class="c-mu"><td><span class="lg"><i></i>Assentos</span><span class="sm">Marcação de poltronas</span></td><td class="cost">—</td><td class="cost">R$ 2.100,00</td></tr><tr class="total"><td>Total</td><td class="cost">—</td><td class="cost">R$ 12.600,00</td></tr></tbody></table></div>
+  <h3 class="sec">Alimentação e passeios</h3>
+  <div class="tablewrap"><table><thead><tr><th>Item</th><th class="cost" style="width:22%">Euros</th><th class="cost" style="width:22%">Reais</th></tr></thead><tbody><tr class="c-si"><td><span class="lg"><i></i>Alimentação</span><span class="sm"></span></td><td class="cost">€ 1.400,00</td><td class="cost">R$ 8.820,00</td></tr><tr class="c-ve"><td><span class="lg"><i></i>Passeios</span><span class="sm"></span></td><td class="cost">€ 600,00</td><td class="cost">R$ 3.780,00</td></tr><tr class="total"><td>Subtotal alimentação + passeios</td><td class="cost">€ 2.000,00</td><td class="cost">R$ 12.600,00</td></tr></tbody></table></div>
+  <div class="sumcard">
+    <span class="eyebrow">Total dos itens acima · casal</span>
+    <div class="big">R$ 41.429,30</div>
+    <p>Hotéis, voos e assentos, alimentação e passeios, sem os deslocamentos dentro da Itália.</p>
+  </div>
+  <div class="note c-bz"><span class="eyebrow">Com os deslocamentos (conta minha)</span><p>Somando os trens, ônibus e barcos da aba Deslocamentos (€ 243,20 a € 255,20, cerca de R$ 1.532,16 a R$ 1.607,76 com o euro a R$ 6,30), o total da viagem fica entre <b>R$ 42.961,46</b> e <b>R$ 43.037,06</b>. Com o táxi aquático em Veneza no lugar do Alilaguna, somem cerca de R$ 630.</p></div>
+</section>
+
 <!-- RESERVAS -->
 <section class="panel c-al" id="reservas" role="tabpanel" hidden>
   <div class="panel-head"><h2>Reservas e pendências</h2><p>Tudo o que o roteiro pede para comprar ou reservar antes. Marquem o que já foi resolvido: a lista é a mesma para os dois.</p></div>
@@ -531,9 +549,7 @@ tr.total td.cost{font-size:16px}
   <div class="box c-mu">
     <ul class="checks">
       <li>Os horários dos voos não estão no roteiro. O dia 20/01 parte de uma chegada às 07h00 em Roma e o dia 03/02 não traz o horário da volta. <span class="tbc">A CONFIRMAR</span></li>
-      <li>Em 25/01 o dia a dia diz “ônibus ou trem” para Siena, e a tabela de deslocamentos considera o ônibus Rapida 131R. O ônibus chega mais perto do centro de Siena; a estação de trem fica mais afastada, no pé da colina <span class="tbc">A CONFIRMAR</span>.</li>
       <li>O dia 29/01 tem duas opções (Merano ou Ortisei). Vale decidir antes por causa do transporte: trem regional para Merano, ônibus para Ortisei.</li>
-      <li>A tabela classifica Bolzano → Verona como “regional ou rápido”, e o guia de compra cita esse trecho entre os de alta velocidade. As duas coisas existem; o rápido é mais caro.</li>
     </ul>
   </div>
 
@@ -555,7 +571,8 @@ tr.total td.cost{font-size:16px}
   };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const TBC = '<span class="tbc">A CONFIRMAR</span>';
-  const eur = v => "€ " + Math.round(v).toLocaleString("pt-BR");
+  const eur = v => { v = Math.round(v*100)/100; return "€ " + (Number.isInteger(v) ? v.toLocaleString("pt-BR") : v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})); };
+  const brl = v => "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
   const gmap = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
   const WD = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
   const MO = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
@@ -608,14 +625,14 @@ tr.total td.cost{font-size:16px}
       ["Noite","","Para a última noite, um clássico aperitivo italiano (pede-se um drink e come-se petiscos à vontade) e um jantar de despedida especial no centro histórico."]]},
     {e:"ro",d:"2027-01-24",tag:"Partida",t:"Rumo a Florença",s:[
       ["Manhã","","Café da manhã no hotel. O FH55 Grand Palatino fica a menos de 10 minutos a pé (ou 5 de táxi) da estação Roma Termini."],
-      ["Embarque","","Cheguem à estação com uns 20 minutos de antecedência e embarquem no trem-bala (Trenitalia ou Italo) em direção à romântica Florença!"]]},
+      ["10h30","Frecciarossa 9416 · classe Standard.","Cheguem à estação Roma Termini com uns 20 minutos de antecedência e embarquem no trem-bala em direção à romântica Florença!"]]},
     {e:"fi",d:"2027-01-24",tag:"Domingo",t:"Chegada e primeiro passeio",s:[
       ["14h00","","Chegada e check-in no Hotel Globus."],
       ["Tarde","","Caminhada leve pelo centro histórico. Vejam a fachada do Duomo de Florença (Santa Maria del Fiore), passeiem pela Piazza della Signoria e cruzem a Ponte Vecchio."],
       ["Fim de tarde","","Subam até a Piazzale Michelangelo para o pôr do sol romântico com vista para a cidade."],
       ["Noite","","Jantar aconchegante no Mercato Centrale ou em uma trattoria próxima ao hotel."]]},
     {e:"fi",d:"2027-01-25",tag:"Segunda",t:"Bate e volta para Siena",si:true,s:[
-      ["Manhã","","Peguem o ônibus ou trem (a poucos passos do hotel) logo após o café da manhã."],
+      ["Manhã","","Peguem o ônibus expresso Rapida 131R (a poucos passos do hotel, na rodoviária ao lado da estação Santa Maria Novella) logo após o café da manhã. A viagem leva cerca de 1h15."],
       ["Dia","","Aproveitem Siena. O Duomo de Siena é um dos mais impressionantes da Itália (muitos acham o interior mais bonito que o de Florença). Almocem uma massa tradicional toscana, como o pici, e caminhem pela Piazza del Campo."],
       ["Fim da tarde","","Retorno para Florença e noite livre."]]},
     {e:"fi",d:"2027-01-26",tag:"Terça",t:"O Renascimento em Florença",s:[
@@ -623,7 +640,7 @@ tr.total td.cost{font-size:16px}
       ["Tarde","","Reservem este horário se quiserem subir na Cúpula de Brunelleschi ou no Campanário de Giotto. Depois, explorem a área do Palazzo Pitti e os Jardins de Boboli (se o frio permitir) ou façam compras nas lojinhas de couro ao redor da Piazza San Lorenzo."]]},
     {e:"fi",d:"2027-01-27",tag:"Quarta",t:"Despedida",s:[
       ["Manhã","","Café da manhã com calma, últimas comprinhas ou um autêntico espresso italiano no balcão de algum café próximo."],
-      ["10h00","Partida","da estação Santa Maria Novella."]]},
+      ["10h36","","Partida da estação Santa Maria Novella no Frecciarossa 8506 (classe Premium) rumo a Bolzano."]]},
     {e:"bz",d:"2027-01-27",tag:"Chegada",t:"Centro histórico de Bolzano (Bozen)",s:[
       ["Tarde","","Explorem o centro histórico, passeiem pela Piazza Walther e sob as famosas arcadas medievais (Via dei Portici)."]]},
     {e:"bz",d:"2027-01-28",tag:"Dia 2",t:"História e natureza",s:[
@@ -633,14 +650,14 @@ tr.total td.cost{font-size:16px}
       ["Opção 1","Merano.","Bate e volta de trem regional (cerca de 40 min) até esta elegante cidade termal."],
       ["Opção 2","Ortisei, Val Gardena.","Ônibus até o vilarejo para ver a neve e os picos das montanhas bem de perto."]]},
     {e:"bz",d:"2027-01-30",tag:"Partida",t:"Descendo as montanhas",s:[
-      ["Manhã","","Check-out e trem descendo as montanhas rumo a Verona."]]},
+      ["08h45","","Partida no Frecciarossa 9721 (classe Premium), descendo as montanhas rumo a Verona. Façam o check-out com antecedência."]]},
     {e:"vr",d:"2027-01-30",tag:"Chegada",t:"Arena de Verona e Via Mazzini",s:[
       ["Tarde","","O hotel fica muito próximo à Piazza Bra, onde está a imponente Arena de Verona. Após o check-in, visitem a Arena (um anfiteatro romano mais antigo que o Coliseu) e caminhem pela elegante Via Mazzini."]]},
     {e:"vr",d:"2027-01-31",tag:"Dia 2",t:"Romance e castelos",s:[
       ["Manhã","","Visitem a Casa de Julieta. Depois, explorem a belíssima Piazza delle Erbe e a Piazza dei Signori."],
       ["Tarde","","Caminhem até o Castelvecchio (atravessem sua ponte fortificada de tijolos vermelhos) e, se houver tempo, visitem os belos Jardins Giusti (Giardino Giusti)."]]},
     {e:"vr",d:"2027-02-01",tag:"Partida",t:"Rumo à lagoa",s:[
-      ["Manhã","","Check-out e trem curto para Veneza."]]},
+      ["11h00","","Partida no Frecciarossa 9717 (classe Premium), após o check-out, para a viagem curta até Veneza."]]},
     {e:"ve",d:"2027-02-01",tag:"Chegada",t:"Grande Canal, San Polo e Cannaregio",s:[
       ["Chegada","","Na estação Venezia Santa Lucia, peguem o vaporetto (ônibus aquático, Linha 1 ou 2) pelo Grande Canal até a parada de <b>Rialto</b>. O hotel fica a passos da Ponte de Rialto."],
       ["Tarde","","Aproveitem para se perder nas ruelas dos bairros de San Polo e Cannaregio."]]},
@@ -648,7 +665,7 @@ tr.total td.cost{font-size:16px}
       ["Manhã","","Acordem cedo e sigam direto para a Praça São Marcos. Visitem a Basílica de São Marcos (reservem antes) e o Palácio Ducal, cruzando a Ponte dos Suspiros."],
       ["Tarde","","Passeio de gôndola ou travessia do canal até a Basílica de Santa Maria della Salute."]]},
     {e:"ve",d:"2027-02-03",tag:"Partida",t:"Dia do retorno",transfer:true,s:[
-      ["Transfer","","Do hotel ao Aeroporto Marco Polo (VCE)."]]}
+      ["Transfer","","Do hotel ao Aeroporto Marco Polo (VCE). Veja as opções abaixo."]]}
   ];
   const dparts = iso => { const [y,m,d] = iso.split("-").map(Number); const dt = new Date(Date.UTC(y,m-1,d)); return {d:String(d).padStart(2,"0"), m:MO[m-1], wd:WD[dt.getUTCDay()]}; };
 
@@ -808,11 +825,11 @@ tr.total td.cost{font-size:16px}
   const C = {roma:[400.8,567.8,"Roma"],florenca:[306.9,371.4,"Florença"],siena:[312.6,418.8,"Siena"],bolzano:[314.4,84.3,"Bolzano"],verona:[286.9,195.8,"Verona"],veneza:[388.7,195.9,"Veneza"],fco:[381.3,578.6,"FCO"],vce:[392,186,"VCE"],merano:[299.7,66.1,"Merano"],ortisei:[338.4,76.2,"Ortisei"]};
   const LEGS = [
     {id:"l1",a:"fco",b:"roma",c:"ro",n:"Aeroporto FCO → Hotel (Roma)",tr:"Leonardo Express + caminhada",tm:"~45 min · 32 min de trem + 10 min a pé",min:28,max:28,fixed:true,dt:"20/01",o:"Aeroporto de Fiumicino",d:"FH55 Grand Hotel Palatino, Roma"},
-    {id:"l2",a:"roma",b:"florenca",c:"fi",n:"Roma → Florença",tr:"Trem de alta velocidade",tm:"1h 30 min",min:40,max:100,dt:"24/01",o:"Roma Termini",d:"Firenze Santa Maria Novella"},
+    {id:"l2",a:"roma",b:"florenca",c:"fi",n:"Roma → Florença",tr:"Frecciarossa 9416",sub:"Partida às 10h30 · Classe Standard",tm:"1h 30 min",min:39.8,max:39.8,dt:"24/01",o:"Roma Termini",d:"Firenze Santa Maria Novella"},
     {id:"l3",a:"florenca",b:"siena",c:"si",n:"Florença → Siena → Florença",tr:"Ônibus expresso (Rapida 131R)",tm:"1h 15 min · por trecho / cada perna",min:36,max:48,dt:"25/01",o:"Firenze Santa Maria Novella",d:"Siena"},
-    {id:"l4",a:"florenca",b:"bolzano",c:"bz",n:"Florença → Bolzano",tr:"Trem de alta velocidade",tm:"3h a 3h 15 min",min:70,max:140,dt:"27/01",o:"Firenze Santa Maria Novella",d:"Bolzano stazione"},
-    {id:"l5",a:"bolzano",b:"verona",c:"vr",n:"Bolzano → Verona",tr:"Trem (regional ou rápido)",tm:"1h 30 min",min:30,max:50,dt:"30/01",o:"Bolzano stazione",d:"Verona Porta Nuova"},
-    {id:"l6",a:"verona",b:"veneza",c:"ve",n:"Verona → Veneza",tr:"Trem de alta velocidade",tm:"1h 15 min",min:30,max:60,dt:"01/02",o:"Verona Porta Nuova",d:"Venezia Santa Lucia"},
+    {id:"l4",a:"florenca",b:"bolzano",c:"bz",n:"Florença → Bolzano",tr:"Frecciarossa 8506",sub:"Partida às 10h36 · Classe Premium",tm:"3h a 3h 15 min",min:53.8,max:53.8,dt:"27/01",o:"Firenze Santa Maria Novella",d:"Bolzano stazione"},
+    {id:"l5",a:"bolzano",b:"verona",c:"vr",n:"Bolzano → Verona",tr:"Frecciarossa 9721",sub:"Partida às 08h45 · Classe Premium",tm:"1h 30 min",min:27.8,max:27.8,dt:"30/01",o:"Bolzano stazione",d:"Verona Porta Nuova"},
+    {id:"l6",a:"verona",b:"veneza",c:"ve",n:"Verona → Veneza",tr:"Frecciarossa 9717",sub:"Partida às 11h00 · Classe Premium",tm:"1h 15 min",min:27.8,max:27.8,dt:"01/02",o:"Verona Porta Nuova",d:"Venezia Santa Lucia"},
     {id:"l7",a:"veneza",b:"vce",c:"ve",n:"Hotel (Veneza) → Aeroporto VCE",tr:"Barco Alilaguna (linha laranja)",tm:"~1 hora",min:30,max:30,fixed:true,dt:"03/02",transfer:true,o:"Rialto Venezia",d:"Aeroporto Marco Polo Venezia"}
   ];
   const OPT_LEGS = [
@@ -844,7 +861,7 @@ tr.total td.cost{font-size:16px}
   function dirLink(l){ return "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin="+encodeURIComponent(l.o)+"&destination="+encodeURIComponent(l.d); }
   function renderLegs(){
     $("#legs").innerHTML = '<span class="eyebrow">Trechos da viagem</span>' + LEGS.map((l,i) =>
-      '<button class="leg c-'+l.c+'" data-leg="'+l.id+'" aria-pressed="'+(selLeg===l.id)+'"><span class="ic">'+(i+1)+'</span><b>'+esc(l.n)+'</b><span>'+esc(l.dt)+' · '+esc(l.tr)+' · '+esc(l.tm.split(" · ")[0])+'</span><a href="'+esc(dirLink(l))+'" target="_blank" rel="noopener">Rota no Google Maps ↗</a></button>').join("") +
+      '<button class="leg c-'+l.c+'" data-leg="'+l.id+'" aria-pressed="'+(selLeg===l.id)+'"><span class="ic">'+(i+1)+'</span><b>'+esc(l.n)+'</b><span>'+esc(l.dt)+' · '+esc(l.tr)+(l.sub?', '+esc(l.sub.split(" · ")[0].toLowerCase()):'')+' · '+esc(l.tm.split(" · ")[0])+'</span><a href="'+esc(dirLink(l))+'" target="_blank" rel="noopener">Rota no Google Maps ↗</a></button>').join("") +
       '<span class="eyebrow" style="margin-top:8px">29/01 · opções de bate e volta</span>' + OPT_LEGS.map(l =>
       '<button class="leg c-'+l.c+'" data-leg="'+l.id+'" aria-pressed="'+(selLeg===l.id)+'"><span class="ic">✦</span><b>'+esc(l.n)+'</b><span>'+esc(l.tm)+'</span><a href="'+esc(dirLink(l))+'" target="_blank" rel="noopener">Rota no Google Maps ↗</a></button>').join("");
   }
@@ -878,21 +895,22 @@ tr.total td.cost{font-size:16px}
     const H = ST.filter(s => s.nn);
     const tot = H.reduce((a,s) => a+s.nn, 0);
     $("#nightbar").innerHTML = H.map(s => '<span class="c-'+s.k+'" style="flex:'+s.nn+'" title="'+esc(s.n)+': '+s.nn+' noites">'+esc(s.n)+' · '+s.nn+'</span>').join("");
+    const PR = {ro:[777.71,4899.57],fi:[443.94,2796.82],bz:[624.44,3933.97],vr:[277.35,1747.31],ve:[452.64,2851.63]};
     const chk = {ro:["20/01","24/01"],fi:["24/01","27/01"],bz:["27/01","30/01"],vr:["30/01","01/02"],ve:["01/02","03/02"]};
-    const extra = {ro:"Via Cavour, bairro de Monti. Check-in às 14h; dá para deixar as malas no guarda-volumes na chegada. A cerca de 10 minutos a pé da Roma Termini.",fi:"Base para o bate e volta a Siena em 25/01. Partida em 27/01 da estação Santa Maria Novella.",bz:"Cerca de 8 minutos de caminhada.",vr:"Muito próximo à Piazza Bra e à Arena de Verona.",ve:"A passos da Ponte de Rialto. Do Santa Lucia, vaporetto Linha 1 ou 2 até a parada Rialto."};
+    const extra = {ro:"Via Cavour, bairro de Monti. Check-in às 14h; dá para deixar as malas no guarda-volumes na chegada. A cerca de 10 minutos a pé da Roma Termini.",fi:"Base para o bate e volta a Siena em 25/01. Partida em 27/01, às 10h36, da estação Santa Maria Novella.",bz:"Cerca de 8 minutos de caminhada.",vr:"Muito próximo à Piazza Bra e à Arena de Verona.",ve:"A passos da Ponte de Rialto. Do Santa Lucia, vaporetto Linha 1 ou 2 até a parada Rialto."};
     $("#stays").innerHTML = H.map(s =>
       '<article class="stay c-'+s.k+'"><div class="top"><span class="eyebrow">'+esc(s.eb.split(" · ")[0])+' · '+esc(s.n)+'</span><h4>'+esc(s.hotel)+'</h4></div>'+
       '<div class="bd"><div class="nights">'+s.nn+' <small>noites</small></div>'+
-      '<dl><dt>Entrada</dt><dd>'+chk[s.k][0]+'</dd><dt>Saída</dt><dd>'+chk[s.k][1]+'</dd></dl>'+
+      '<dl><dt>Entrada</dt><dd>'+chk[s.k][0]+'</dd><dt>Saída</dt><dd>'+chk[s.k][1]+'</dd><dt>Valor</dt><dd>'+eur(PR[s.k][0])+' · '+brl(PR[s.k][1])+'</dd></dl>'+
       '<p style="font-size:14px">'+esc(extra[s.k])+'</p>'+
       '<div class="links"><a href="'+esc(gmap(s.q))+'" target="_blank" rel="noopener">Ver no Google Maps ↗</a><button class="linkbtn" data-gostage2="'+s.k+'">Dias nesta cidade →</button></div></div></article>').join("") +
-      '<p class="hint" style="grid-column:1/-1">Total: '+tot+' noites na Itália.</p>';
+      '<p class="hint" style="grid-column:1/-1">Total: '+tot+' noites na Itália · € 2.576,08 (R$ 16.229,30), com o euro a R$ 6,30. <button class="linkbtn" data-gotab="custos">Ver o orçamento completo →</button></p>';
     $("#stays").addEventListener("click", e => { const b = e.target.closest("[data-gostage2]"); if(!b) return; stageFilter = b.dataset.gostage2; renderRoute(); renderStages(); showTab("roteiro"); });
   })();
 
   /* ================= Deslocamentos ================= */
-  $("#legrows").innerHTML = LEGS.map(l => '<tr class="c-'+l.c+'"><td><span class="lg"><i></i>'+esc(l.n)+'</span><span class="sm">'+esc(l.dt)+'</span></td><td>'+esc(l.tr)+'</td><td>'+esc(l.tm.split(" · ")[0])+(l.tm.includes(" · ")?'<span class="sm">'+esc(l.tm.split(" · ")[1])+'</span>':'')+'</td><td class="cost">'+(l.fixed?eur(l.min)+' (fixo)':eur(l.min)+' a '+eur(l.max))+'</td></tr>').join("") +
-    '<tr class="total"><td colspan="3">Total estimado · casal<span class="sm">Transportes entre cidades e aeroportos</span></td><td class="cost">€ 264 a € 456</td></tr>';
+  $("#legrows").innerHTML = LEGS.map(l => '<tr class="c-'+l.c+'"><td><span class="lg"><i></i>'+esc(l.n)+'</span><span class="sm">'+esc(l.dt)+'</span></td><td>'+esc(l.tr)+(l.sub?'<span class="sm">'+esc(l.sub)+'</span>':'')+'</td><td>'+esc(l.tm.split(" · ")[0])+(l.tm.includes(" · ")?'<span class="sm">'+esc(l.tm.split(" · ")[1])+'</span>':'')+'</td><td class="cost">'+(l.min===l.max?eur(l.min)+(l.fixed?' (fixo)':''):eur(l.min)+' a '+eur(l.max))+'</td></tr>').join("") +
+    '<tr class="total"><td colspan="3">Total estimado · casal<span class="sm">Transportes entre cidades e aeroportos</span></td><td class="cost">€ 243,20 a € 255,20</td></tr>';
   const TR = [
     {id:"ali",eb:"Melhor custo-benefício",n:"Alilaguna · Linha Laranja",p:"O barco sai da parada de Rialto e vai direto pelas águas até o Aeroporto Marco Polo.",cost:"cerca de € 15 por pessoa",time:"em torno de 1 hora",casal:30},
     {id:"taxi",eb:"Mais confortável",n:"Táxi aquático privado",p:"A opção mais glamourosa: um barco privativo pega vocês perto do hotel e leva direto ao aeroporto.",cost:"€ 120 a € 150",time:"cerca de 30 minutos",casal:130},
@@ -935,10 +953,10 @@ tr.total td.cost{font-size:16px}
 
   /* ================= Reservas (do roteiro) ================= */
   const TASKS = [
-    {id:"tr-ro-fi",c:"fi",w:"now",wl:"60 a 90 dias antes",t:"Trem Roma → Florença (24/01)",q:"Compre as passagens com antecedência nos sites da Trenitalia ou Italo Treno.",d:"Faixa mínima: comprar de 26/10 a 25/11/2026 (90 a 60 dias antes)."},
-    {id:"tr-fi-bz",c:"bz",w:"now",wl:"60 a 90 dias antes",t:"Trem Florença → Bolzano (27/01, saída 10h00 de S.M.N.)",q:"Trem de alta velocidade, 3h a 3h 15 min.",d:"Faixa mínima: comprar de 29/10 a 28/11/2026."},
-    {id:"tr-bz-vr",c:"vr",w:"now",wl:"60 a 90 dias antes",t:"Trem Bolzano → Verona (30/01)",q:"Trem (regional ou rápido), 1h 30 min.",d:"Faixa mínima: comprar de 01/11 a 01/12/2026."},
-    {id:"tr-vr-ve",c:"ve",w:"now",wl:"60 a 90 dias antes",t:"Trem Verona → Veneza (01/02)",q:"Trem de alta velocidade, 1h 15 min.",d:"Faixa mínima: comprar de 03/11 a 03/12/2026."},
+    {id:"tr-ro-fi",c:"fi",paid:true,w:"later",wl:"Pago",t:"Trem Roma → Florença (24/01, Frecciarossa 9416, 10h30)",q:"Classe Standard, 1h 30 min.",d:"€ 39,80 o casal."},
+    {id:"tr-fi-bz",c:"bz",paid:true,w:"later",wl:"Pago",t:"Trem Florença → Bolzano (27/01, Frecciarossa 8506, 10h36)",q:"Classe Premium, 3h a 3h 15 min, saindo de S.M.N.",d:"€ 53,80 o casal."},
+    {id:"tr-bz-vr",c:"vr",paid:true,w:"later",wl:"Pago",t:"Trem Bolzano → Verona (30/01, Frecciarossa 9721, 08h45)",q:"Classe Premium, 1h 30 min.",d:"€ 27,80 o casal."},
+    {id:"tr-vr-ve",c:"ve",paid:true,w:"later",wl:"Pago",t:"Trem Verona → Veneza (01/02, Frecciarossa 9717, 11h00)",q:"Classe Premium, 1h 15 min.",d:"€ 27,80 o casal."},
     {id:"vaticano",c:"ro",w:"soon",wl:"Antes da viagem",t:"Museus Vaticanos e Capela Sistina (22/01, 09h00)",q:"Ingressos antecipados são obrigatórios!",d:"Etapa Roma, dia 3."},
     {id:"borghese",c:"ro",w:"soon",wl:"Meses antes",t:"Galleria Borghese (23/01, manhã)",q:"As reservas esgotam meses antes.",d:"Etapa Roma, dia 4."},
     {id:"pantheon",c:"ro",w:"soon",wl:"Antes da viagem",t:"Pantheon (23/01, tarde)",q:"Lembrem-se de reservar a entrada, que agora é paga.",d:"Etapa Roma, dia 4."},
@@ -950,8 +968,8 @@ tr.total td.cost{font-size:16px}
     {id:"alilaguna",c:"ve",w:"later",wl:"Online ou na hora",t:"Alilaguna Linha Laranja Rialto → Aeroporto (03/02)",q:"Compre online e troque pelo bilhete físico nas docas, ou compre nos guichês na hora de embarcar.",d:"www.alilaguna.it"}
   ];
   function taskHtml(t){
-    const done = !!doneMap[t.id];
-    return '<div class="task c-'+t.c+(done?' done':'')+'"><input type="checkbox" id="tk-'+t.id+'" data-id="'+t.id+'"'+(done?' checked':'')+(canWrite?'':' disabled')+'>'+
+    const done = !!doneMap[t.id] || !!t.paid;
+    return '<div class="task c-'+t.c+(done?' done':'')+'"><input type="checkbox" id="tk-'+t.id+'" data-id="'+t.id+'"'+(done?' checked':'')+(canWrite&&!t.paid?'':' disabled')+'>'+
       '<label for="tk-'+t.id+'"><b>'+esc(t.t)+'</b>'+(t.q?'<q>'+esc(t.q)+'</q>':'')+'<span>'+esc(t.d)+'</span></label><span class="when '+t.w+'">'+esc(t.wl)+'</span></div>';
   }
   function renderTasks(){
@@ -959,9 +977,9 @@ tr.total td.cost{font-size:16px}
     const extra = SUG.filter(s => s.task && sugOn[s.id]).map(s => Object.assign({c:s.c}, s.task, {id:"s-"+s.id}));
     $("#extraWrap").hidden = !extra.length;
     $("#tasksx").innerHTML = extra.map(taskHtml).join("");
-    const all = TASKS.concat(extra), n = all.filter(t => doneMap[t.id]).length;
+    const all = TASKS.concat(extra), n = all.filter(t => doneMap[t.id] || t.paid).length;
     $("#prog").style.width = Math.round(100*n/all.length)+"%";
-    const urgent = all.filter(t => t.w==="now" && !doneMap[t.id]).length;
+    const urgent = all.filter(t => t.w==="now" && !doneMap[t.id] && !t.paid).length;
     const badge = $("#badge"); badge.textContent = urgent; badge.hidden = urgent===0;
   }
   $("#reservas").addEventListener("change", async e => {
@@ -977,9 +995,9 @@ tr.total td.cost{font-size:16px}
       p:"O Carnaval de Veneza 2027 vai de 27/01 a 09/02. Vocês estarão em Veneza de 01 a 03/02, no meio da festa.",
       li:["Se os hotéis de Verona e Veneza ainda não estiverem garantidos, reservem logo: a cidade lota e os preços sobem.","Vaporetto e Praça São Marcos ficam mais cheios; a reserva da Basílica fica ainda mais importante.","Vale levar ou comprar máscaras e ver o programa oficial quando sair. Programação de 2027 "+TBC+"."],
       src:[["Europe for Visitors: datas do Carnaval de Veneza","https://europeforvisitors.com/venice/articles/venice-carnival-dates.htm"]]},
-    {id:"trens",c:"bz",city:"all",tag:"Agora",t:"A janela de 60 a 90 dias dos trens já começou",
-      p:"O próprio roteiro diz que a faixa mínima de preço exige comprar com 60 a 90 dias de antecedência. Pelas datas da viagem, isso dá:",
-      li:["Roma → Florença (24/01): de 26/10 a 25/11/2026","Florença → Bolzano (27/01): de 29/10 a 28/11/2026","Bolzano → Verona (30/01): de 01/11 a 01/12/2026","Verona → Veneza (01/02): de 03/11 a 03/12/2026"],
+    {id:"trens",c:"bz",city:"all",tag:"Pago",t:"Os quatro trens já estão pagos",
+      p:"Total de € 149,20 para o casal. Deixem os QR Codes salvos no celular (funcionam offline no app) e cheguem 20 a 30 minutos antes de cada partida.",
+      li:["Roma → Florença (24/01): Frecciarossa 9416, 10h30, Standard, € 39,80","Florença → Bolzano (27/01): Frecciarossa 8506, 10h36, Premium, € 53,80","Bolzano → Verona (30/01): Frecciarossa 9721, 08h45, Premium, € 27,80","Verona → Veneza (01/02): Frecciarossa 9717, 11h00, Premium, € 27,80"],
       src:[]},
     {id:"trevi",c:"ro",city:"ro",tag:"Custo novo",t:"Fontana di Trevi agora cobra € 2 por pessoa",
       p:"Desde 02/02/2026, a área junto à fonte é paga: € 2 por pessoa, de segunda a sexta das 11h30 às 22h e nos fins de semana das 9h às 22h. Fora desse horário a visita é grátis. Em 20/01/2027 (quarta), o horário do roteiro (15h30 a 17h30) cai no período pago.",
@@ -992,8 +1010,8 @@ tr.total td.cost{font-size:16px}
       task:{w:"soon",wl:"30+ dias antes",t:"Coliseu, Fórum e Palatino (21/01, 08h30)",q:"",d:"Site oficial colosseo.it. Padrão € 18 ou Full Experience € 24."},
       src:[["Mala de Aventuras: preços do Coliseu 2026","https://www.maladeaventuras.com/como-visitar-o-coliseu-roma/"]]},
     {id:"vaticano",c:"ro",city:"ro",tag:"Data",t:"Vaticano: as vendas abrem 60 dias antes",
-      p:"Os ingressos dos Museus Vaticanos saem no site oficial exatamente 60 dias antes da visita: para 22/01/2027, por volta de 23/11/2026. Custam € 25 online (€ 20 + € 5 de reserva). Os primeiros horários da manhã esgotam em poucas horas na alta temporada.",
-      li:["Vale pôr um lembrete no celular para 23/11/2026."],
+      p:"Os ingressos dos Museus Vaticanos saem no site oficial exatamente 60 dias antes da visita: para 22/01/2027, desde por volta de 23/11/2026, então já estão à venda. Custam € 25 online (€ 20 + € 5 de reserva). Os primeiros horários da manhã esgotam rápido.",
+      li:["Se ainda não compraram, vale garantir o horário das 09h00 do roteiro agora."],
       src:[["Loudavým krokem: Musei Vaticani 2026","https://loudavymkrokem.cz/it/musei-vaticani-biglietti-cosa-vedere/"]]},
     {id:"borghese",c:"ro",city:"ro",tag:"Reserva",t:"Galleria Borghese: visita em blocos de 2 horas",
       p:"A entrada é só com horário marcado, em blocos fixos de 2 horas, por cerca de € 18 a € 20. Não vendem na porta. Para caber no bloco de 09h30 a 12h30 do roteiro, um horário logo no início da manhã deixa tempo para o parque depois.",
@@ -1056,7 +1074,7 @@ tr.total td.cost{font-size:16px}
   $("#sources").innerHTML = SRC.map(s => '<li><a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a></li>').join("");
 
   /* ================= Abas e sincronização ================= */
-  const TABS = ["panorama","roteiro","hospedagem","deslocamentos","restaurantes","reservas","sugestoes"];
+  const TABS = ["panorama","roteiro","hospedagem","deslocamentos","restaurantes","custos","reservas","sugestoes"];
   const tabsEl = $(".tabs");
   function moveInd(center){
     const b = $('.tabs button[aria-selected="true"]'), ind = $(".tabind"); if(!b || !ind) return;
